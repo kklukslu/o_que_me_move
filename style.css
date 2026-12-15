@@ -1,0 +1,569 @@
+
+/*CONFIGURAÇÕES GERAIS*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #5B1013;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;/*estudar antes da entrega*/
+}
+
+
+/*CABEÇALHO DA PÁGINA PRINCIPAL */
+
+/* Imagem de fundo do cabeçalho */
+.detalhes {
+    background-image: url("imagens/detalhepagina.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Organização do título e da imagem principal */
+.container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 40px;
+    gap: 30px;/*estudar antes da entrega*/
+}
+
+/* Texto do cabeçalho */
+.textomenu {
+    text-align: center;
+    min-width: 0; /*estudar antes da entrega*/
+}
+
+/* Título principal */
+#titulo_principal {
+    font-family: 'Castoro Titling', Georgia, serif;
+    font-size: 96px;
+    color: #ffffff;
+    margin-top: 100px;
+    margin-bottom: 5px;
+    font-weight: 500; /*estudar antes da entrega*/
+}
+
+/* Subtítulo principal */
+.subprinc {
+    font-family: 'Castoro Titling', Georgia, serif;
+    font-size: 40px;
+    color: #ffffff;
+    margin-top: 0;
+    font-weight: 500;
+}
+
+/* Imagem do cabeçalho */
+.container img {
+    max-width: 45%; /*estudar antes da entrega*/
+    height: auto;/*estudar antes da entrega*/
+    object-fit: contain;/*estudar antes da entrega*/
+}
+
+
+/* 3. MENU DE NAVEGAÇÃO */
+
+/* Organização dos itens do menu */
+.menu-principal ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;/*estudar antes da entrega*/
+    list-style: none;/*estudar antes da entrega*/
+    padding: 20px;/*estudar antes da entrega*/
+    margin: 0;/*estudar antes da entrega*/
+}
+
+/* Aparência dos links */
+.menu-principal a {
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    text-decoration: underline;
+    text-underline-offset: 8px;/*estudar antes da entrega*/
+}
+
+/* Efeito ao passar o mouse nos links */
+.menu-principal a:hover {
+    color: #E8A6A6;
+    text-decoration-color: #E8A6A6;/*estudar antes da entrega*/
+}
+
+
+/*DIVISOR DE CONTEÚDO */
+
+.divisao {
+    width: 100%;/*estudar antes da entrega*/
+    height: auto;/*estudar antes da entrega*/
+    display: block;/*estudar antes da entrega*/
+    margin-top: -5%;
+    margin-bottom: 20px;
+}
+
+
+/*TÍTULOS E TEXTOS*/
+
+/* Títulos das seções */
+.sub {
+    font-family: 'Castoro Titling', Georgia, serif;
+    font-size: 40px;
+    color: #ffffff;
+    margin-top: 150px;
+    margin-bottom: 0;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Título da primeira seção */
+#sub1 {
+    font-family: 'Castoro Titling', Georgia, serif;
+    font-size: 40px;
+    color: #ffffff;
+    margin-top: 150px;
+    margin-bottom: 60px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Subtítulos */
+.subsub {
+    font-family: 'Castoro Titling', Georgia, serif;
+    font-size: 30px;
+    color: #ffffff;
+    margin-top: 0;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Textos comuns */
+.textos {
+    text-align: center;
+    color: #ffffff;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+    line-height: 1.5;/*estudar antes da entrega*/
+}
+
+/* Textos com fundo colorido */
+.texto1 {
+    background-color: #92503C;
+    text-align: center;
+    color: #ffffff;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 0px;
+    margin-left: 100px;
+    margin-right: 100px;
+    padding: 15px;/*estudar antes da entrega*/
+    line-height: 1.5;/*estudar antes da entrega*/
+}
+
+
+/* 6. DETALHES E IMAGENS DO CONTEÚDO*/
+
+/* Fundo decorativo das seções */
+.detalhecontrario {/*estudar antes da entrega*/
+    background-image: url("imagens/detalhepagina.png");/*estudar antes da entrega*/
+    background-size: 100% auto;/*estudar antes da entrega*/
+    background-position: center top;/*estudar antes da entrega*/
+    background-repeat: no-repeat;/*estudar antes da entrega*/
+    width: 100%;/*estudar antes da entrega*/
+    min-height: 300px;/*estudar antes da entrega*/
+    margin-top: -100px;/*estudar antes da entrega*/
+}
+
+/* Imagem da carta */
+#carta {
+    height: 200px;
+    width: 250px;
+    max-width: 80%;
+    object-fit: contain;/*estudar antes da entrega*/
+    margin-top: 0;
+    margin-bottom: 90px;
+    margin-left: 70px;
+}
+
+/* Grupo de imagens 1 */
+.imagensjuntas1 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-flow: row nowrap;
+    gap: 20px;
+    width: 100%;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    padding: 0 40px;
+}
+
+/* Imagens do grupo 1 */
+.imagensjuntas1 img {
+    max-width: 30%;
+    height: auto;/*estudar antes da entrega*/
+    object-fit: contain;/*estudar antes da entrega*/
+    margin-top: 0px;
+}
+
+/* Imagens dentro de artigos */
+article img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;/*estudar antes da entrega*/
+}
+
+/* Grupo de imagens 2 */
+.imagensjuntas2 {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    height: 250px;
+    margin-top: -50px;
+    margin-bottom: 50px;
+    padding: 0 40px;
+    box-sizing: border-box;/*estudar antes da entrega*/
+}
+
+/* Imagens do grupo 2 */
+.imagensjuntas2 img {
+    max-width: 40%;
+    max-height: 100%;
+    height: auto;/*estudar antes da entrega*/
+    object-fit: contain;/*estudar antes da entrega*/
+}
+
+
+/*  MENU LATERAL E RODAPÉ */
+
+/* Menu lateral fixo */
+aside {
+    position: fixed;
+    right: 0;/*estudar antes da entrega*/
+    top: 40%;/*estudar antes da entrega*/
+    z-index: 10;/*estudar antes da entrega*/
+}
+
+/* Estilização do menu lateral */
+.menulateral {
+    max-width: 400px;
+    background-color: #92503C;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    color: #ffffff;
+    padding: 30px 15px;
+}
+
+/* Imagens do rodapé */
+footer img {
+    width: 40px;
+    height: auto;
+    margin: 10px;
+}
+
+/* Endereço do rodapé */
+footer address {
+    font-style: normal;
+}
+
+
+/* CABEÇALHO DA GALERIA */
+
+/* Organização do cabeçalho */
+.cabecalho-galeria {
+    text-align: center;
+    padding: 45px 20px;/*estudar antes da entrega*/
+    color: white;
+}
+
+/* Título da galeria */
+.cabecalho-galeria h1 {
+    font-family: 'Castoro Titling', serif;
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+/* Subtítulo da galeria */
+.cabecalho-galeria h2 {
+    font-size: 23px;
+    font-weight: normal;
+    margin-top: 0;
+}
+
+
+/* GALERIA DE IMAGENS */
+
+/* Área que contém a galeria */
+#galeria {
+    max-width: 1200px;
+    margin: auto;/*estudar antes da entrega*/
+    padding: 20px 30px 70px;/*estudar antes da entrega*/
+}
+
+/* Organização das imagens em colunas */
+.mural {
+    columns: 3;
+    column-gap: 15px;
+}
+
+/* Imagens da galeria */
+.mural img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+    break-inside: avoid;/*estudar antes da entrega*/
+    border-radius: 4px;/*estudar antes da entrega*/
+    transition: transform 0.3s ease;/*estudar antes da entrega*/
+}
+
+/* Efeito ao passar o mouse nas imagens */
+.mural img:hover {
+    transform: scale(1.02);
+}
+
+
+/*RESPONSIVIDADE PARA TABLETS */
+/*estudar antes da entrega TUDO, URGENTEMENTE!!!!!!!!!!*/
+
+@media screen and (max-width: 1024px) {
+
+    /* Galeria com duas colunas */
+    .mural {
+        columns: 2;
+    }
+
+    /* Título da galeria */
+    .cabecalho-galeria h1 {
+        font-size: 48px;
+    }
+
+    /* Cabeçalho principal */
+    .container {
+        padding: 0 20px;
+        gap: 15px;
+    }
+
+    #titulo_principal {
+        font-size: 65px;
+        margin-top: 60px;
+    }
+
+    .subprinc {
+        font-size: 28px;
+    }
+
+    /* Menu de navegação */
+    .menu-principal ul {
+        gap: 20px;
+    }
+
+    .menu-principal a {
+        font-size: 14px;
+    }
+
+    /* Textos */
+    .textos,
+    .texto1 {
+        font-size: 24px;
+        margin-left: 40px;
+        margin-right: 40px;
+    }
+
+    /* Títulos */
+    .sub,
+    #sub1 {
+        font-size: 32px;
+    }
+
+    .subsub {
+        font-size: 25px;
+    }
+
+    /* Detalhes do fundo */
+    .detalhecontrario {
+        margin-top: -50px;
+    }
+
+    /* Imagem da carta */
+    #carta {
+        margin-left: 30px;
+    }
+
+    /* Esconde o menu lateral */
+    aside {
+        display: none;
+    }
+}
+
+
+/*RESPONSIVIDADE PARA CELULARES*/
+
+@media screen and (max-width: 600px) {
+
+    /* Cabeçalho da galeria */
+    .cabecalho-galeria {
+        padding: 30px 15px;
+    }
+
+    .cabecalho-galeria h1 {
+        font-size: 38px;
+    }
+
+    .cabecalho-galeria h2 {
+        font-size: 18px;
+    }
+
+    /* Galeria */
+    #galeria {
+        padding: 15px;
+    }
+
+    .mural {
+        columns: 2;
+        column-gap: 10px;
+    }
+
+    .mural img {
+        margin-bottom: 10px;
+    }
+
+    /* Grupo de imagens 2 */
+    .imagensjuntas2 {
+        height: auto;
+        margin-top: 0;
+        margin-bottom: 40px;
+        padding: 0 15px;
+    }
+
+    .imagensjuntas2 img {
+        max-width: 45%;
+    }
+
+    /* Cabeçalho principal */
+    .container {
+        flex-direction: column;
+        padding: 20px 15px;
+        gap: 10px;
+    }
+
+    #titulo_principal {
+        font-size: 38px;
+        margin-top: 30px;
+    }
+
+    .subprinc {
+        font-size: 20px;
+    }
+
+    .container img {
+        width: 100%;
+        max-width: 85%;
+    }
+
+    /* Menu de navegação */
+    .menu-principal ul {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .menu-principal a {
+        font-size: 13px;
+    }
+
+    /* Divisor */
+    .divisao {
+        margin-top: -2%;
+        margin-bottom: 10px;
+    }
+
+    /* Títulos */
+    .sub,
+    #sub1 {
+        font-size: 25px;
+        margin-top: 70px;
+        margin-bottom: 20px;
+        padding: 0 10px;
+    }
+
+    .subsub {
+        font-size: 20px;
+        padding: 0 10px;
+    }
+
+    /* Textos */
+    .textos,
+    .texto1 {
+        font-size: 17px;
+        margin-left: 15px;
+        margin-right: 15px;
+        padding: 12px;
+        line-height: 1.5;
+    }
+
+    /* Fundo decorativo */
+    .detalhecontrario {
+        background-size: cover;
+        margin-top: -20px;
+        min-height: auto;
+    }
+
+    /* Imagem da carta */
+    #carta {
+        display: block;
+        width: 180px;
+        height: auto;
+        margin: 20px auto 50px;
+    }
+
+    /* Grupo de imagens 1 */
+    .imagensjuntas1 {
+        flex-wrap: wrap;
+        gap: 15px;
+        margin: 50px 0;
+        padding: 0 15px;
+    }
+
+    .imagensjuntas1 img {
+        max-width: 45%;
+    }
+
+    /* Imagens dos artigos */
+    article img {
+        max-width: 85%;
+        height: auto;
+    }
+
+    /* Esconde o menu lateral */
+    aside {
+        display: none;
+    }
+
+    /* Rodapé */
+    footer {
+        font-size: 13px;
+        padding: 20px 10px;
+    }
+
+    footer img {
+        width: 30px;
+    }
+}
